@@ -134,6 +134,7 @@ mod prepasses;
 mod probe_kit;
 pub mod progress;
 mod quad_list;
+mod quest;
 mod ragdolls;
 pub mod recoil;
 pub mod report;
