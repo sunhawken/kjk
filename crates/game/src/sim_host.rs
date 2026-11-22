@@ -1286,6 +1286,7 @@ pub(crate) fn player_command(
             (held(Action::Block), sim::holds::BLOCK),
             (held(Action::Kick), sim::holds::KICK),
             (held(Action::Aim), sim::holds::AIM),
+            (held(Action::Sprint), sim::holds::SPRINT),
         ]
         .iter()
         .filter(|(on, _)| *on)

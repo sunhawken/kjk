@@ -131,6 +131,8 @@ pub enum Action {
     Report,
     /// Save a picture of the window in the screenshots folder (`report`).
     Screenshot,
+    /// Run three times as fast while held (`sim::holds::SPRINT`).
+    Sprint,
 }
 
 /// The action bar's slots, from the first to the tenth.
@@ -159,7 +161,7 @@ pub(crate) const UNBOUND: &str = "none";
 /// Each action: its settings name, its label, its default key or mouse
 /// button (none for an action that has no key until the player binds one),
 /// and whether it is a movement key.
-pub(crate) const ACTIONS: [(Action, &str, &str, Option<Input>, bool); 61] = [
+pub(crate) const ACTIONS: [(Action, &str, &str, Option<Input>, bool); 62] = [
     (
         Action::Forward,
         "forward",
@@ -568,6 +570,13 @@ pub(crate) const ACTIONS: [(Action, &str, &str, Option<Input>, bool); 61] = [
         "Take a screenshot",
         Some(Input::Key(KeyCode::PrintScreen)),
         false,
+    ),
+    (
+        Action::Sprint,
+        "sprint",
+        "Sprint (x3)",
+        Some(Input::Key(KeyCode::Backquote)),
+        true,
     ),
 ];
 

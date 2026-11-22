@@ -155,7 +155,12 @@ pub mod holds {
     pub const AIM: u8 = 1 << 2;
     /// A blaster's feat attack.
     pub const FEAT: u8 = 1 << 3;
+    /// Run three times as fast while held (a sprint key; moving, not walking).
+    pub const SPRINT: u8 = 1 << 4;
 }
+
+/// How much faster a sprint runs.
+pub const SPRINT_SCALE: f32 = 3.0;
 
 /// How many seats there can be: every value of a `Seat`.
 pub const SEATS: usize = 256;
